@@ -5,7 +5,6 @@ services:
     plan: free
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    healthCheckPath: /healthz
     envVars:
       - key: N8N_HOST
         value: 0.0.0.0
@@ -34,7 +33,7 @@ services:
       - key: GENERIC_TIMEZONE
         value: America/Sao_Paulo
       - key: NODE_OPTIONS
-        value: "--max-old-space-size=320"
+        value: "--max-old-space-size=256"
       - key: N8N_RUNNERS_ENABLED
         value: "false"
       - key: N8N_CONCURRENCY_PRODUCTION_LIMIT
