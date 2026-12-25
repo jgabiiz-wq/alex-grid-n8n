@@ -5,7 +5,6 @@ services:
     plan: free
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    dockerCommand: start
     healthCheckPath: /healthz
     envVars:
       - key: N8N_HOST
@@ -17,11 +16,11 @@ services:
       - key: N8N_PROTOCOL
         value: https
       - key: WEBHOOK_URL
-        value: https://alex-grid-n8n.onrender.com/
+        value: https://alex-grid-n8n-h5b1.onrender.com/
       - key: N8N_WEBHOOK_URL
-        value: https://alex-grid-n8n.onrender.com/
+        value: https://alex-grid-n8n-h5b1.onrender.com/
       - key: N8N_EDITOR_BASE_URL
-        value: https://alex-grid-n8n.onrender.com/
+        value: https://alex-grid-n8n-h5b1.onrender.com/
       - key: N8N_DISABLE_UI
         value: "false"
       - key: EXECUTIONS_MODE
@@ -51,7 +50,7 @@ services:
       - key: DB_TYPE
         value: postgresdb
       - key: DB_POSTGRESDB_SCHEMA
-        value: n8n
+        value: public
       - key: DB_POSTGRESDB_HOST
         sync: false
       - key: DB_POSTGRESDB_PORT
