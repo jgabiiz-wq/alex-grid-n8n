@@ -33,7 +33,7 @@ services:
       - key: GENERIC_TIMEZONE
         value: America/Sao_Paulo
       - key: NODE_OPTIONS
-        value: "--max-old-space-size=192"
+        value: "--max-old-space-size=384"
       - key: N8N_RUNNERS_ENABLED
         value: "false"
       - key: N8N_CONCURRENCY_PRODUCTION_LIMIT
